@@ -1,0 +1,7 @@
+# Binaries & build artifacts
+geticon
+bin/
+dist/
+cache/
+*.out
+.DS_Store
